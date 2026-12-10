@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ais-website-eight.vercel.app/sitemap.xml
+Sitemap: https://atijataputta.vercel.app/sitemap.xml
