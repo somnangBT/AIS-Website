@@ -48,6 +48,19 @@ export default function Hero() {
             ទាក់ទងសាលា
           </a>
         </div>
+
+        <figure className="mx-auto mt-10 max-w-3xl">
+          <Image
+            src="/photos/classroom-wide.jpg"
+            alt="បន្ទប់រៀនកុំព្យូទ័ររបស់សាលា សិស្សកំពុងរៀន"
+            width={700}
+            height={394}
+            className="aspect-video w-full rounded-3xl object-cover shadow-lg ring-4 ring-gold-500/60"
+          />
+          <figcaption className="mt-3 text-sm text-brand-100">
+            បន្ទប់រៀនកុំព្យូទ័ររបស់សាលា — ថ្នាក់ចុងសប្ដាហ៍ (សៅរ៍–អាទិត្យ)
+          </figcaption>
+        </figure>
       </div>
     </section>
   );

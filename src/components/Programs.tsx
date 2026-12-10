@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { COMPUTER_COURSES, ENGLISH_GROUPS } from "@/data/school";
 import SectionHeading from "./SectionHeading";
 import { BookIcon, ClockIcon, ComputerIcon } from "./icons";
@@ -84,6 +85,25 @@ export default function Programs() {
                 វគ្គកុំព្យូទ័រនីមួយៗរៀននៅថ្ងៃសៅរ៍–អាទិត្យ ដោយលោកអ្នកអាចជ្រើសរើស
                 វេនព្រឹក វេនរសៀល ឬវេនយប់ តាមពេលទំនេររបស់លោកអ្នក។
                 សូមមើលម៉ោងលម្អិតនៅផ្នែក «ម៉ោងរៀន» ខាងក្រោម។
+              </p>
+              <div className="mt-5 grid grid-cols-2 gap-3">
+                <Image
+                  src="/photos/classroom-students.jpg"
+                  alt="សិស្សកំពុងរៀននៅមុខកុំព្យូទ័រ"
+                  width={700}
+                  height={394}
+                  className="aspect-video w-full rounded-2xl object-cover"
+                />
+                <Image
+                  src="/photos/classroom-desk.jpg"
+                  alt="សិស្សរៀនកុំព្យូទ័រតាមតុវែងក្នុងបន្ទប់រៀន"
+                  width={462}
+                  height={260}
+                  className="aspect-video w-full rounded-2xl object-cover"
+                />
+              </div>
+              <p className="mt-2 text-center text-sm text-slate-500">
+                បន្ទប់រៀនកុំព្យូទ័ររបស់សាលា
               </p>
             </div>
           </article>

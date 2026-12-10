@@ -8,6 +8,7 @@ import { CloseIcon, MenuIcon, PhoneIcon, TelegramIcon } from "./icons";
 const NAV_LINKS = [
   { href: "#about", label: "អំពីសាលា" },
   { href: "#programs", label: "កម្មវិធីសិក្សា" },
+  { href: "#gallery", label: "រូបភាព" },
   { href: "#schedule", label: "ម៉ោងរៀន" },
   { href: "#contact", label: "ទំនាក់ទំនង" },
 ];

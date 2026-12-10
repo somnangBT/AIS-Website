@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { SCHOOL } from "@/data/school";
 import SectionHeading from "./SectionHeading";
 import { PinIcon } from "./icons";
@@ -21,6 +22,20 @@ export default function About() {
           <PinIcon className="h-5 w-5 shrink-0 text-gold-600" />
           {SCHOOL.locationKm}
         </p>
+
+        <figure className="mx-auto mt-10 max-w-xs text-center">
+          <Image
+            src="/photos/director-diploma.jpg"
+            alt="នាយកសាលាកំពុងទទួលសញ្ញាបត្រ"
+            width={394}
+            height={518}
+            className="mx-auto w-full rounded-3xl object-cover shadow-md ring-1 ring-slate-200"
+          />
+          <figcaption className="mt-3 text-sm leading-relaxed text-slate-600">
+            ព្រះអង្គគ្រូ ផាត ភន នាយកសាលា ទទួលសញ្ញាបត្របរិញ្ញាបត្រ
+            នៅសាកលវិទ្យាល័យបញ្ញាសាស្ត្រ (២០២៦)
+          </figcaption>
+        </figure>
 
         <div className="mx-auto mt-10 grid max-w-4xl grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
           {SCHOOL.motto.map((value) => (

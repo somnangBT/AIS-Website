@@ -78,3 +78,43 @@ export const COMPUTER_SHIFTS: { name: string; time: string }[] = [
   { name: "វេនរសៀល", time: "13:00 – 17:00" },
   { name: "វេនយប់", time: "18:00 – 19:45" },
 ];
+
+// Real photos from the school's own Facebook posts (saved in
+// public/photos). Web-size versions — keep display sizes moderate.
+export const GALLERY_PHOTOS: { src: string; alt: string; caption: string }[] = [
+  {
+    src: "/photos/ceremony-speech.jpg",
+    alt: "កម្មវិធីចែកវិញ្ញាបនបត្ររបស់សាលា",
+    caption: "កម្មវិធីចែកវិញ្ញាបនបត្រ លើកទី ៦ · ២០២៦",
+  },
+  {
+    src: "/photos/ceremony-certificate-1.jpg",
+    alt: "សិស្សទទួលវិញ្ញាបនបត្រ",
+    caption: "កម្មវិធីចែកវិញ្ញាបនបត្រ លើកទី ៦ · ២០២៦",
+  },
+  {
+    src: "/photos/ceremony-certificate-2.jpg",
+    alt: "សិស្សកាន់វិញ្ញាបនបត្រ",
+    caption: "កម្មវិធីចែកវិញ្ញាបនបត្រ លើកទី ៦ · ២០២៦",
+  },
+  {
+    src: "/photos/ceremony-certificate-3.jpg",
+    alt: "សិស្សទទួលវិញ្ញាបនបត្រពីព្រះសង្ឃ",
+    caption: "កម្មវិធីចែកវិញ្ញាបនបត្រ លើកទី ៦ · ២០២៦",
+  },
+  {
+    src: "/photos/ceremony-monk-mic.jpg",
+    alt: "ព្រះសង្ឃកំពុងមានព្រះបន្ទូលក្នុងកម្មវិធី",
+    caption: "កម្មវិធីចែកវិញ្ញាបនបត្រ លើកទី ៦ · ២០២៦",
+  },
+  {
+    src: "/photos/director-graduation-group.jpg",
+    alt: "រូបក្រុមក្នុងពិធីប្រគល់សញ្ញាបត្រ",
+    caption: "ពិធីប្រគល់សញ្ញាបត្រ នៅសាកលវិទ្យាល័យបញ្ញាសាស្ត្រ · ២០២៦",
+  },
+  {
+    src: "/photos/classroom-work.jpg",
+    alt: "សិស្សកំពុងរៀនកុំព្យូទ័រ",
+    caption: "ថ្នាក់កុំព្យូទ័រចុងសប្ដាហ៍",
+  },
+];
