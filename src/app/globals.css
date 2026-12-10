@@ -11,7 +11,7 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-kantumruy), Arial, Helvetica, sans-serif;
+  --font-sans: var(--font-noto-khmer), Arial, Helvetica, sans-serif;
 
   /* AIS brand palette, sampled from the school logo:
      deep royal blue + sky blue ring, gold "AIS" lettering. */
@@ -33,5 +33,11 @@ html {
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-kantumruy), Arial, Helvetica, sans-serif;
+  font-family: var(--font-noto-khmer), Arial, Helvetica, sans-serif;
+}
+
+/* Latin display accents only (the school's English name, motto words):
+   Playfair Display has no Khmer glyphs, so never put Khmer text in it. */
+.font-display-latin {
+  font-family: var(--font-playfair), Georgia, "Times New Roman", serif;
 }

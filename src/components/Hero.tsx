@@ -44,7 +44,7 @@ export default function Hero() {
         <h1 className="mt-3 text-4xl font-bold leading-snug text-white sm:text-6xl sm:leading-snug">
           {SCHOOL.nameKm}
         </h1>
-        <p className="mt-3 text-xs font-semibold uppercase tracking-[0.3em] text-brand-100 sm:text-base">
+        <p className="font-display-latin mt-3 text-xs font-semibold uppercase tracking-[0.3em] text-brand-100 sm:text-base">
           {SCHOOL.nameEn}
         </p>
 

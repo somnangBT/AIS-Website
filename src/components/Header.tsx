@@ -66,7 +66,7 @@ export default function Header() {
               <span className="block text-[22px] font-bold leading-snug text-navy-950 sm:text-3xl">
                 {SCHOOL.nameKm}
               </span>
-              <span className="mt-1 block text-[11px] font-semibold uppercase tracking-[0.22em] text-navy-900 sm:text-xs">
+              <span className="font-display-latin mt-1 block text-[11px] font-semibold uppercase tracking-[0.22em] text-navy-900 sm:text-xs">
                 {SCHOOL.nameEn}
               </span>
             </span>

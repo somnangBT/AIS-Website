@@ -44,7 +44,7 @@ export default function About() {
               className="rounded-2xl border border-slate-200 bg-brand-100/50 px-4 py-5 text-center"
             >
               <p className="text-xl font-bold text-navy-900 sm:text-2xl">{value.km}</p>
-              <p className="mt-1 text-xs font-semibold uppercase tracking-wider text-slate-500 sm:text-sm">
+              <p className="font-display-latin mt-1 text-xs font-semibold uppercase tracking-wider text-slate-500 sm:text-sm">
                 {value.en}
               </p>
             </div>

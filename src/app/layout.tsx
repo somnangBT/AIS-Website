@@ -1,14 +1,21 @@
 import type { Metadata } from "next";
-import { Kantumruy_Pro } from "next/font/google";
+import { Noto_Sans_Khmer, Playfair_Display } from "next/font/google";
 import "./globals.css";
 
 // Khmer first: the site is all Khmer, and system Khmer fonts differ a
-// lot between phones — bundling Kantumruy Pro makes it render the same
-// on every screen.
-const kantumruy = Kantumruy_Pro({
-  variable: "--font-kantumruy",
+// lot between phones — bundling Noto Sans Khmer makes it render the
+// same on every screen. Playfair Display is loaded only for Latin
+// display text (the school's English name), for a PUC-style touch.
+const notoSansKhmer = Noto_Sans_Khmer({
+  variable: "--font-noto-khmer",
   subsets: ["khmer", "latin"],
-  weight: ["400", "500", "600", "700"],
+  weight: ["400", "500", "600", "700", "800"],
+});
+
+const playfair = Playfair_Display({
+  variable: "--font-playfair",
+  subsets: ["latin"],
+  weight: ["500", "600", "700"],
 });
 
 export const metadata: Metadata = {
@@ -26,7 +33,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="km" className={`${kantumruy.variable} h-full antialiased`}>
+    <html lang="km" className={`${notoSansKhmer.variable} ${playfair.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
   );

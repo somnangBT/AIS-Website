@@ -16,7 +16,7 @@ export default function Footer() {
           />
           <div>
             <p className="text-lg font-bold text-white">{SCHOOL.nameKm}</p>
-            <p className="mt-0.5 text-xs font-medium uppercase tracking-[0.18em] text-slate-400">
+            <p className="font-display-latin mt-0.5 text-xs font-medium uppercase tracking-[0.18em] text-slate-400">
               {SCHOOL.nameEn} ({SCHOOL.shortName})
             </p>
             <p className="mt-2 text-sm text-brand-100">
