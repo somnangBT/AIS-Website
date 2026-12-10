@@ -124,6 +124,14 @@ export function CloseIcon({ className = "h-6 w-6" }: IconProps) {
   );
 }
 
+export function ChatIcon({ className = "h-6 w-6" }: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden="true">
+      <path d="M6.25 2h11.5C19.545 2 21 3.455 21 5.25v8.25c0 1.795-1.455 3.25-3.25 3.25H12l-4.72 4.28c-.536.486-1.53.106-1.53-.585V16.75H6.25C4.455 16.75 3 15.295 3 13.5V5.25C3 3.455 4.455 2 6.25 2ZM8.25 10.688a1.313 1.313 0 1 0 0-2.626 1.313 1.313 0 0 0 0 2.626Zm3.75 0a1.313 1.313 0 1 0 0-2.626 1.313 1.313 0 0 0 0 2.626Zm3.75 0a1.313 1.313 0 1 0 0-2.626 1.313 1.313 0 0 0 0 2.626Z" />
+    </svg>
+  );
+}
+
 export function FacebookIcon({ className = "h-5 w-5" }: IconProps) {
   return (
     <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden="true">
