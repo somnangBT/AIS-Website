@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Reveal from "./Reveal";
 
 // Two program cards overlapping the bottom of the photo hero — the
 // "Choosing the Right Path / Commitment to Excellence" pattern from
@@ -29,11 +30,13 @@ export default function FeatureCards() {
   return (
     <section aria-label="កម្មវិធីសិក្សាសំខាន់ៗ" className="relative z-20">
       <div className="mx-auto -mt-16 grid max-w-5xl gap-6 px-4 sm:-mt-24 sm:grid-cols-2 sm:px-6">
-        {CARDS.map((card) => (
-          <article
+        {CARDS.map((card, i) => (
+          <Reveal
             key={card.title}
-            className="overflow-hidden rounded-3xl bg-white shadow-xl ring-1 ring-slate-200"
+            variant={i === 0 ? "left" : "right"}
+            className="h-full"
           >
+            <article className="h-full overflow-hidden rounded-3xl bg-white shadow-xl ring-1 ring-slate-200">
             <Image
               src={card.photo}
               alt={card.alt}
@@ -52,7 +55,8 @@ export default function FeatureCards() {
                 មើលបន្ថែម <span aria-hidden="true">→</span>
               </a>
             </div>
-          </article>
+            </article>
+          </Reveal>
         ))}
       </div>
     </section>

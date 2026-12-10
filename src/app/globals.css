@@ -34,10 +34,50 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-noto-khmer), Arial, Helvetica, sans-serif;
+  /* Reveal animations slide elements in from the sides; clip any
+     momentary horizontal overflow (clip, not hidden, so the sticky
+     header keeps working). */
+  overflow-x: clip;
 }
 
 /* Latin display accents only (the school's English name, motto words):
    Playfair Display has no Khmer glyphs, so never put Khmer text in it. */
 .font-display-latin {
   font-family: var(--font-playfair), Georgia, "Times New Roman", serif;
+}
+
+/* Scroll-reveal (see components/Reveal.tsx). Elements render visible;
+   JS adds .rv-armed after mount to apply the hidden start state, then
+   .rv-shown when the element scrolls into view. Without JS — or with
+   reduced motion — content is simply visible, never stuck hidden. */
+.rv {
+  transition:
+    opacity 0.65s ease-out,
+    transform 0.65s ease-out;
+}
+.rv-armed.rv-up:not(.rv-shown) {
+  opacity: 0;
+  transform: translateY(28px);
+}
+.rv-armed.rv-left:not(.rv-shown) {
+  opacity: 0;
+  transform: translateX(-32px);
+}
+.rv-armed.rv-right:not(.rv-shown) {
+  opacity: 0;
+  transform: translateX(32px);
+}
+.rv-armed.rv-pop:not(.rv-shown) {
+  opacity: 0;
+  transform: translateY(14px) scale(0.96);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rv {
+    transition: none;
+  }
+  .rv-armed:not(.rv-shown) {
+    opacity: 1;
+    transform: none;
+  }
 }

@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { GALLERY_ALBUMS } from "@/data/school";
 import SectionHeading from "./SectionHeading";
+import Reveal from "./Reveal";
 
 export default function Gallery() {
   return (
@@ -12,7 +13,8 @@ export default function Gallery() {
         />
 
         {GALLERY_ALBUMS.map((album) => (
-          <div key={album.title} className="mt-12">
+          <Reveal key={album.title} variant="up">
+            <div className="mt-12">
             <h3 className="flex items-center gap-3 text-xl font-semibold text-navy-900">
               <span
                 aria-hidden="true"
@@ -37,7 +39,8 @@ export default function Gallery() {
                 </figure>
               ))}
             </div>
-          </div>
+            </div>
+          </Reveal>
         ))}
       </div>
     </section>

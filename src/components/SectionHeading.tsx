@@ -1,3 +1,5 @@
+import Reveal from "./Reveal";
+
 export default function SectionHeading({
   title,
   subtitle,
@@ -8,7 +10,8 @@ export default function SectionHeading({
   dark?: boolean;
 }) {
   return (
-    <div className="mx-auto max-w-2xl text-center">
+    <Reveal variant="pop">
+      <div className="mx-auto max-w-2xl text-center">
       <h2
         className={`text-2xl font-bold sm:text-3xl ${
           dark ? "text-white" : "text-navy-900"
@@ -26,6 +29,7 @@ export default function SectionHeading({
           {subtitle}
         </p>
       ) : null}
-    </div>
+      </div>
+    </Reveal>
   );
 }

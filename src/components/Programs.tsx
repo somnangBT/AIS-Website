@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { COMPUTER_COURSES, ENGLISH_GROUPS } from "@/data/school";
 import SectionHeading from "./SectionHeading";
+import Reveal from "./Reveal";
 import { BookIcon, ClockIcon, ComputerIcon } from "./icons";
 
 export default function Programs() {
@@ -14,7 +15,8 @@ export default function Programs() {
 
         <div className="mt-10 grid gap-6 lg:grid-cols-2 lg:gap-8">
           {/* English program */}
-          <article className="overflow-hidden rounded-3xl bg-white shadow-sm ring-1 ring-slate-200">
+          <Reveal variant="left" className="h-full">
+            <article className="h-full overflow-hidden rounded-3xl bg-white shadow-sm ring-1 ring-slate-200">
             <header className="bg-navy-900 px-6 py-5">
               <div className="flex items-center gap-3">
                 <span className="flex h-11 w-11 items-center justify-center rounded-full bg-white/10 text-gold-500">
@@ -50,10 +52,12 @@ export default function Programs() {
                 </div>
               ))}
             </div>
-          </article>
+            </article>
+          </Reveal>
 
           {/* Computer program */}
-          <article className="overflow-hidden rounded-3xl bg-white shadow-sm ring-1 ring-slate-200">
+          <Reveal variant="right" className="h-full">
+            <article className="h-full overflow-hidden rounded-3xl bg-white shadow-sm ring-1 ring-slate-200">
             <header className="bg-navy-900 px-6 py-5">
               <div className="flex items-center gap-3">
                 <span className="flex h-11 w-11 items-center justify-center rounded-full bg-white/10 text-gold-500">
@@ -106,7 +110,8 @@ export default function Programs() {
                 បន្ទប់រៀនកុំព្យូទ័ររបស់សាលា
               </p>
             </div>
-          </article>
+            </article>
+          </Reveal>
         </div>
       </div>
     </section>

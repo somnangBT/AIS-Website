@@ -1,5 +1,6 @@
 import { COMPUTER_SHIFTS } from "@/data/school";
 import SectionHeading from "./SectionHeading";
+import Reveal from "./Reveal";
 import { ClockIcon } from "./icons";
 
 export default function Schedule() {
@@ -13,7 +14,8 @@ export default function Schedule() {
         />
 
         <div className="mx-auto mt-10 grid max-w-4xl gap-6 md:grid-cols-2">
-          <article className="rounded-3xl bg-white p-6">
+          <Reveal variant="left" className="h-full">
+            <article className="h-full rounded-3xl bg-white p-6">
             <h3 className="flex items-center gap-2 text-lg font-bold text-navy-900">
               <ClockIcon className="h-6 w-6 text-gold-600" />
               ភាសាអង់គ្លេសទូទៅ
@@ -31,9 +33,11 @@ export default function Schedule() {
             <p className="mt-4 text-sm leading-relaxed text-slate-600">
               គ្រប់កម្រិតទាំង ៩ រៀនក្នុងម៉ោងតែមួយនេះ។
             </p>
-          </article>
+            </article>
+          </Reveal>
 
-          <article className="rounded-3xl bg-white p-6">
+          <Reveal variant="right" className="h-full">
+            <article className="h-full rounded-3xl bg-white p-6">
             <h3 className="flex items-center gap-2 text-lg font-bold text-navy-900">
               <ClockIcon className="h-6 w-6 text-gold-600" />
               កុំព្យូទ័ររដ្ឋបាល
@@ -53,7 +57,8 @@ export default function Schedule() {
                 </div>
               ))}
             </dl>
-          </article>
+            </article>
+          </Reveal>
         </div>
       </div>
     </section>

@@ -38,9 +38,13 @@ export default function Header() {
           reads far better on this bright blue than white would. It
           scrolls away — the navy menu bar below is the sticky part.
           (No search box: this is a one-page site, and a search that
-          finds nothing helps nobody.) */}
+          finds nothing helps nobody.)
+          On phones the masthead condenses — small logo, the name on one
+          compact line, and no social row (the floating ContactDock
+          covers those contacts) — so the header stays slim where most
+          visitors actually see it. Desktop keeps the full masthead. */}
       <div className="bg-[#0AB1FF]">
-        <div className="mx-auto max-w-6xl px-4 py-4 sm:px-6 lg:grid lg:grid-cols-[1fr_auto_1fr] lg:items-center lg:gap-4">
+        <div className="mx-auto max-w-6xl px-4 py-2.5 sm:px-6 sm:py-4 lg:grid lg:grid-cols-[1fr_auto_1fr] lg:items-center lg:gap-4">
           <nav className="hidden items-center gap-5 lg:flex" aria-label="តំណភ្ជាប់រហ័ស">
             {UTILITY_LINKS.map((link) => (
               <a
@@ -53,26 +57,26 @@ export default function Header() {
             ))}
           </nav>
 
-          <a href="#top" className="flex items-center justify-center gap-3">
+          <a href="#top" className="flex items-center justify-center gap-2 sm:gap-3">
             <Image
               src="/logo.png"
               alt="និមិត្តសញ្ញា AIS"
               width={80}
               height={80}
-              className="h-16 w-16 shrink-0 rounded-full sm:h-20 sm:w-20"
+              className="h-10 w-10 shrink-0 rounded-full sm:h-20 sm:w-20"
               priority
             />
             <span className="min-w-0 leading-tight">
-              <span className="block text-[22px] font-bold leading-snug text-navy-950 sm:text-3xl">
+              <span className="block whitespace-nowrap text-base font-bold leading-snug text-navy-950 sm:text-3xl">
                 {SCHOOL.nameKm}
               </span>
-              <span className="font-display-latin mt-1 block text-[11px] font-semibold uppercase tracking-[0.22em] text-navy-900 sm:text-xs">
+              <span className="font-display-latin mt-0.5 block whitespace-nowrap text-[9px] font-semibold uppercase tracking-[0.22em] text-navy-900 sm:mt-1 sm:text-xs">
                 {SCHOOL.nameEn}
               </span>
             </span>
           </a>
 
-          <div className="mt-3 flex items-center justify-center gap-2 lg:mt-0 lg:justify-end">
+          <div className="mt-3 hidden items-center justify-center gap-2 lg:mt-0 lg:flex lg:justify-end">
             <a
               href={SCHOOL.facebook}
               target="_blank"

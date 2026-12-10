@@ -7,6 +7,7 @@ import Schedule from "@/components/Schedule";
 import Gallery from "@/components/Gallery";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
+import ContactDock from "@/components/ContactDock";
 
 export default function Home() {
   return (
@@ -22,6 +23,7 @@ export default function Home() {
         <Contact />
       </main>
       <Footer />
+      <ContactDock />
     </>
   );
 }

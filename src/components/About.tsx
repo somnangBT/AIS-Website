@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { SCHOOL } from "@/data/school";
 import SectionHeading from "./SectionHeading";
+import Reveal from "./Reveal";
 import { PinIcon } from "./icons";
 
 export default function About() {
@@ -9,7 +10,8 @@ export default function About() {
       <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-16">
         <SectionHeading title="អំពីសាលា" />
 
-        <p className="mx-auto mt-6 max-w-3xl text-center text-base leading-loose text-slate-700 sm:text-lg sm:leading-loose">
+        <Reveal variant="left">
+          <p className="mx-auto mt-6 max-w-3xl text-center text-base leading-loose text-slate-700 sm:text-lg sm:leading-loose">
           {SCHOOL.nameKm} ({SCHOOL.shortName}) ជាសាលាឯកជនមួយនៅខេត្តព្រៃវែង
           ដែលបង្រៀនកម្មវិធី ២ គឺ <strong className="text-navy-900">ភាសាអង់គ្លេសទូទៅ</strong>{" "}
           ចាប់ពីកម្រិតកុមាររហូតដល់កម្រិតវិទ្យាល័យ និង{" "}
@@ -22,8 +24,10 @@ export default function About() {
           <PinIcon className="h-5 w-5 shrink-0 text-gold-600" />
           {SCHOOL.locationKm}
         </p>
+        </Reveal>
 
-        <figure className="mx-auto mt-10 max-w-xs text-center">
+        <Reveal variant="right">
+          <figure className="mx-auto mt-10 max-w-xs text-center">
           <Image
             src="/photos/director-diploma.jpg"
             alt="នាយកសាលាកំពុងទទួលសញ្ញាបត្រ"
@@ -35,9 +39,11 @@ export default function About() {
             ព្រះអង្គគ្រូ ផាត ភន នាយកសាលា ទទួលសញ្ញាបត្របរិញ្ញាបត្រ
             នៅសាកលវិទ្យាល័យបញ្ញាសាស្ត្រ (២០២៦)
           </figcaption>
-        </figure>
+          </figure>
+        </Reveal>
 
-        <div className="mx-auto mt-10 grid max-w-4xl grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
+        <Reveal variant="up">
+          <div className="mx-auto mt-10 grid max-w-4xl grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
           {SCHOOL.motto.map((value) => (
             <div
               key={value.en}
@@ -49,7 +55,8 @@ export default function About() {
               </p>
             </div>
           ))}
-        </div>
+          </div>
+        </Reveal>
       </div>
     </section>
   );

@@ -1,5 +1,6 @@
 import { SCHOOL } from "@/data/school";
 import SectionHeading from "./SectionHeading";
+import Reveal from "./Reveal";
 import { MailIcon, PhoneIcon, PinIcon, TelegramIcon } from "./icons";
 
 export default function Contact() {
@@ -11,7 +12,8 @@ export default function Contact() {
           subtitle="ការចុះឈ្មោះចូលរៀនត្រូវធ្វើនៅការិយាល័យសាលាផ្ទាល់។ លោកអ្នកអាចទូរស័ព្ទ ឬផ្ញើសារមកសួរព័ត៌មានជាមុនបាន។ អំពីតម្លៃសិក្សា សូមទាក់ទងសាលាតាមលេខខាងក្រោម។"
         />
 
-        <div className="mx-auto mt-10 grid max-w-4xl gap-4 sm:grid-cols-2">
+        <Reveal variant="pop">
+          <div className="mx-auto mt-10 grid max-w-4xl gap-4 sm:grid-cols-2">
           <a
             href={SCHOOL.directorPhoneHref}
             className="flex items-center gap-4 rounded-3xl bg-gold-500 px-6 py-5 text-navy-950 transition hover:bg-gold-600"
@@ -73,14 +75,16 @@ export default function Contact() {
               <span className="block truncate text-lg font-bold">{SCHOOL.email}</span>
             </span>
           </a>
-        </div>
+          </div>
+        </Reveal>
 
         <p className="mx-auto mt-8 flex max-w-4xl items-start justify-center gap-2 text-center text-base font-medium text-navy-800 sm:items-center">
           <PinIcon className="mt-0.5 h-5 w-5 shrink-0 text-gold-600 sm:mt-0" />
           ទីតាំងសាលា៖ {SCHOOL.locationKm}
         </p>
 
-        <div className="mx-auto mt-8 max-w-4xl">
+        <Reveal variant="up">
+          <div className="mx-auto mt-8 max-w-4xl">
           <div className="overflow-hidden rounded-3xl shadow-md ring-1 ring-slate-200">
             <iframe
               src={SCHOOL.mapEmbedUrl}
@@ -103,7 +107,8 @@ export default function Contact() {
               បើកក្នុង Google Maps
             </a>
           </div>
-        </div>
+          </div>
+        </Reveal>
       </div>
     </section>
   );
