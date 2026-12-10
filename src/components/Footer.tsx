@@ -65,6 +65,17 @@ export default function Footer() {
 
         <div className="mt-8 border-t border-white/10 pt-5 text-center text-xs text-slate-500">
           © {new Date().getFullYear()} {SCHOOL.nameKm} ({SCHOOL.shortName})
+          <p className="mt-1.5">
+            អភិវឌ្ឍន៍ដោយ{" "}
+            <a
+              href="https://portfolio-with-nextjs-sigma.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-display-latin font-medium tracking-wide text-slate-400 transition hover:text-gold-500 hover:underline"
+            >
+              YORN Somnang
+            </a>
+          </p>
         </div>
       </div>
     </footer>
