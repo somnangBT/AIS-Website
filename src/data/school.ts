@@ -13,7 +13,7 @@ export const SCHOOL = {
     { km: "សប្បុរស", en: "Integrity" },
     { km: "កតញ្ញូ", en: "Gratitude" },
   ],
-  locationKm: "ខាងជើងវត្តកោះអណ្ដែត (ឈើទាល) រាជធានីភ្នំពេញ",
+  locationKm: "ភូមិឈើទាល ឃុំឬស្សីស្រុក ស្រុកពាមជរ ខេត្តព្រៃវែង (ខាងជើងវត្តកោះអណ្ដែត)",
   directorPhoneDisplay: "085 36 12 00",
   directorPhoneHref: "tel:+85585361200",
   managerPhoneDisplay: "076 552 18 32",
@@ -21,6 +21,10 @@ export const SCHOOL = {
   email: "phatphern1996@gmail.com",
   telegram: "https://t.me/ruralschool",
   facebook: "https://www.facebook.com/profile.php?id=61552359674989",
+  // Map pin: Wat Koh Andaet — the school is immediately north of the wat.
+  mapEmbedUrl:
+    "https://www.google.com/maps?q=10.993285,105.283691&z=15&output=embed",
+  mapUrl: "https://www.google.com/maps/search/?api=1&query=10.993285,105.283691",
 };
 
 export const ENGLISH_GROUPS: {

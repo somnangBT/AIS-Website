@@ -79,6 +79,31 @@ export default function Contact() {
           <PinIcon className="mt-0.5 h-5 w-5 shrink-0 text-gold-600 sm:mt-0" />
           ទីតាំងសាលា៖ {SCHOOL.locationKm}
         </p>
+
+        <div className="mx-auto mt-8 max-w-4xl">
+          <div className="overflow-hidden rounded-3xl shadow-md ring-1 ring-slate-200">
+            <iframe
+              src={SCHOOL.mapEmbedUrl}
+              title="ផែនទីទីតាំងសាលា"
+              aria-label="ផែនទីទីតាំងសាលា"
+              loading="lazy"
+              allowFullScreen
+              referrerPolicy="no-referrer-when-downgrade"
+              className="h-80 w-full border-0 sm:h-96"
+            />
+          </div>
+          <div className="mt-4 text-center">
+            <a
+              href={SCHOOL.mapUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-full bg-navy-900 px-6 py-3 text-base font-bold text-white transition hover:bg-navy-800"
+            >
+              <PinIcon className="h-5 w-5 text-gold-500" />
+              បើកក្នុង Google Maps
+            </a>
+          </div>
+        </div>
       </div>
     </section>
   );

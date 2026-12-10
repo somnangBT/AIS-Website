@@ -10,7 +10,7 @@ export default function About() {
         <SectionHeading title="អំពីសាលា" />
 
         <p className="mx-auto mt-6 max-w-3xl text-center text-base leading-loose text-slate-700 sm:text-lg sm:leading-loose">
-          {SCHOOL.nameKm} ({SCHOOL.shortName}) ជាសាលាឯកជនមួយនៅរាជធានីភ្នំពេញ
+          {SCHOOL.nameKm} ({SCHOOL.shortName}) ជាសាលាឯកជនមួយនៅខេត្តព្រៃវែង
           ដែលបង្រៀនកម្មវិធី ២ គឺ <strong className="text-navy-900">ភាសាអង់គ្លេសទូទៅ</strong>{" "}
           ចាប់ពីកម្រិតកុមាររហូតដល់កម្រិតវិទ្យាល័យ និង{" "}
           <strong className="text-navy-900">កុំព្យូទ័ររដ្ឋបាល</strong>{" "}

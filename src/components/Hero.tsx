@@ -56,7 +56,7 @@ export default function Hero() {
 
         <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-slate-200 sm:text-lg">
           សាលាមានកម្មវិធីសិក្សា ២ គឺ ភាសាអង់គ្លេសទូទៅ និង កុំព្យូទ័ររដ្ឋបាល
-          សម្រាប់កុមារ ក្មេងជំទង់ និងយុវជន នៅរាជធានីភ្នំពេញ។
+          សម្រាប់កុមារ ក្មេងជំទង់ និងយុវជន នៅខេត្តព្រៃវែង។
         </p>
 
         <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
