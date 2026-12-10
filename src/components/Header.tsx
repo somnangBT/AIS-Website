@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import { SCHOOL } from "@/data/school";
-import { CloseIcon, MenuIcon, PhoneIcon, TelegramIcon } from "./icons";
+import { CloseIcon, FacebookIcon, MenuIcon, PhoneIcon, TelegramIcon } from "./icons";
 
 const NAV_LINKS = [
   { href: "#top", label: "ទំព័រដើម" },
@@ -14,96 +14,154 @@ const NAV_LINKS = [
   { href: "#contact", label: "ទំនាក់ទំនង" },
 ];
 
+// Small utility links on the left of the white masthead. PUC puts
+// STUDENT · STAFF · ALUMNI there; on this one-page school site they
+// point at the sections parents and students ask about most.
+const UTILITY_LINKS = [
+  { href: "#programs", label: "សម្រាប់សិស្ស" },
+  { href: "#schedule", label: "ម៉ោងរៀន" },
+  { href: "#gallery", label: "រូបភាព" },
+];
+
+const SOCIAL_BUTTON_CLASS =
+  "flex h-11 w-11 items-center justify-center rounded-full bg-navy-900 text-white transition hover:bg-navy-700";
+
 export default function Header() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 bg-navy-950 shadow-md">
-      <div className="mx-auto flex h-16 max-w-6xl items-center gap-3 px-4 sm:h-[72px] sm:px-6">
-        <a href="#top" className="flex min-w-0 items-center gap-3">
-          <Image
-            src="/logo.png"
-            alt="AIS logo"
-            width={44}
-            height={44}
-            className="h-11 w-11 shrink-0 rounded-full bg-white p-0.5"
-            priority
-          />
-          <span className="min-w-0 leading-tight">
-            <span className="block truncate text-base font-bold text-white sm:text-lg">
-              {SCHOOL.nameKm}
-            </span>
-            <span className="block truncate text-[11px] font-medium tracking-wide text-brand-100 sm:text-xs">
-              {SCHOOL.nameEn} ({SCHOOL.shortName})
-            </span>
-          </span>
-        </a>
+    <>
+      {/* White masthead, modelled on puc.edu.kh: utility links on the
+          left, the school's logo + name in the centre, contact/social
+          buttons on the right. It scrolls away — the navy menu bar
+          below is the sticky part. (No search box: this is a one-page
+          site, and a search that finds nothing helps nobody.) */}
+      <div className="bg-white">
+        <div className="mx-auto max-w-6xl px-4 py-4 sm:px-6 lg:grid lg:grid-cols-[1fr_auto_1fr] lg:items-center lg:gap-4">
+          <nav className="hidden items-center gap-5 lg:flex" aria-label="តំណភ្ជាប់រហ័ស">
+            {UTILITY_LINKS.map((link) => (
+              <a
+                key={link.href + link.label}
+                href={link.href}
+                className="text-sm font-semibold text-navy-900 transition hover:text-gold-600"
+              >
+                {link.label}
+              </a>
+            ))}
+          </nav>
 
-        <nav className="ml-auto hidden items-center gap-1 xl:flex" aria-label="មាតិកា">
-          {NAV_LINKS.map((link) => (
+          <a href="#top" className="flex items-center justify-center gap-3">
+            <Image
+              src="/logo.png"
+              alt="និមិត្តសញ្ញា AIS"
+              width={80}
+              height={80}
+              className="h-16 w-16 shrink-0 rounded-full sm:h-20 sm:w-20"
+              priority
+            />
+            <span className="min-w-0 leading-tight">
+              <span className="block text-[22px] font-bold leading-snug text-navy-950 sm:text-3xl">
+                {SCHOOL.nameKm}
+              </span>
+              <span className="mt-1 block text-[11px] font-semibold uppercase tracking-[0.22em] text-navy-800 sm:text-xs">
+                {SCHOOL.nameEn}
+              </span>
+            </span>
+          </a>
+
+          <div className="mt-3 flex items-center justify-center gap-2 lg:mt-0 lg:justify-end">
             <a
-              key={link.href}
-              href={link.href}
-              className="rounded-lg px-3 py-2 text-[15px] font-medium text-white/90 transition hover:bg-white/10 hover:text-gold-500"
+              href={SCHOOL.facebook}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook របស់សាលា"
+              title="Facebook របស់សាលា"
+              className={SOCIAL_BUTTON_CLASS}
             >
-              {link.label}
+              <FacebookIcon className="h-5 w-5" />
             </a>
-          ))}
-        </nav>
+            <a
+              href={SCHOOL.telegram}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Telegram របស់សាលា"
+              title="Telegram របស់សាលា"
+              className={SOCIAL_BUTTON_CLASS}
+            >
+              <TelegramIcon className="h-5 w-5" />
+            </a>
+            <a
+              href={SCHOOL.directorPhoneHref}
+              aria-label={`ទូរស័ព្ទទៅសាលា ${SCHOOL.directorPhoneDisplay}`}
+              title={`ទូរស័ព្ទ៖ ${SCHOOL.directorPhoneDisplay}`}
+              className={SOCIAL_BUTTON_CLASS}
+            >
+              <PhoneIcon className="h-5 w-5" />
+            </a>
+          </div>
+        </div>
+      </div>
 
-        <div className="ml-auto flex items-center gap-2 xl:ml-4">
-          <a
-            href={SCHOOL.telegram}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Telegram របស់សាលា"
-            className="flex h-11 w-11 items-center justify-center rounded-full bg-brand-500 text-white transition hover:bg-navy-700"
-          >
-            <TelegramIcon className="h-5 w-5" />
-          </a>
-          <a
-            href={SCHOOL.directorPhoneHref}
-            className="hidden h-11 items-center gap-2 rounded-full bg-gold-500 px-4 text-[15px] font-bold text-navy-950 transition hover:bg-gold-600 sm:flex"
-          >
-            <PhoneIcon className="h-5 w-5" />
-            {SCHOOL.directorPhoneDisplay}
-          </a>
+      {/* Navy menu bar — sticky, like PUC's, sitting under the masthead.
+          Menu only, centred; the logo and name live in the masthead. */}
+      <div className="sticky top-0 z-50 bg-navy-950 shadow-md">
+        <div className="mx-auto flex h-14 max-w-6xl items-center gap-2 px-4 sm:px-6">
           <button
             type="button"
             onClick={() => setOpen((v) => !v)}
             aria-label={open ? "បិទបញ្ជី" : "បើកបញ្ជី"}
             aria-expanded={open}
-            className="flex h-11 w-11 items-center justify-center rounded-full text-white transition hover:bg-white/10 xl:hidden"
+            className="flex h-11 w-11 items-center justify-center rounded-full text-white transition hover:bg-white/10 lg:hidden"
           >
             {open ? <CloseIcon /> : <MenuIcon />}
           </button>
-        </div>
-      </div>
 
-      {open ? (
-        <nav className="border-t border-white/10 bg-navy-950 px-4 py-3 xl:hidden" aria-label="មាតិកា">
-          <ul className="flex flex-col">
+          <nav className="hidden flex-1 items-center justify-center gap-1 lg:flex" aria-label="មាតិកា">
             {NAV_LINKS.map((link) => (
-              <li key={link.href}>
-                <a
-                  href={link.href}
-                  onClick={() => setOpen(false)}
-                  className="block rounded-lg px-3 py-3 text-base font-medium text-white transition hover:bg-white/10"
-                >
-                  {link.label}
-                </a>
-              </li>
+              <a
+                key={link.href}
+                href={link.href}
+                className="rounded-lg px-3 py-2 text-[15px] font-medium text-white/90 transition hover:bg-white/10 hover:text-gold-500"
+              >
+                {link.label}
+              </a>
             ))}
-          </ul>
+          </nav>
+
           <a
             href={SCHOOL.directorPhoneHref}
-            className="mt-2 flex h-12 items-center justify-center gap-2 rounded-full bg-gold-500 text-base font-bold text-navy-950"
+            className="ml-auto flex h-11 items-center gap-2 rounded-full bg-gold-500 px-4 text-[15px] font-bold text-navy-950 transition hover:bg-gold-600 lg:hidden"
           >
             <PhoneIcon className="h-5 w-5" />
-            ទូរស័ព្ទ៖ {SCHOOL.directorPhoneDisplay}
+            {SCHOOL.directorPhoneDisplay}
           </a>
-        </nav>
-      ) : null}
-    </header>
+        </div>
+
+        {open ? (
+          <nav className="border-t border-white/10 bg-navy-950 px-4 py-3 lg:hidden" aria-label="មាតិកា">
+            <ul className="flex flex-col">
+              {NAV_LINKS.map((link) => (
+                <li key={link.href}>
+                  <a
+                    href={link.href}
+                    onClick={() => setOpen(false)}
+                    className="block rounded-lg px-3 py-3 text-base font-medium text-white transition hover:bg-white/10"
+                  >
+                    {link.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+            <a
+              href={SCHOOL.directorPhoneHref}
+              className="mt-2 flex h-12 items-center justify-center gap-2 rounded-full bg-gold-500 text-base font-bold text-navy-950"
+            >
+              <PhoneIcon className="h-5 w-5" />
+              ទូរស័ព្ទ៖ {SCHOOL.directorPhoneDisplay}
+            </a>
+          </nav>
+        ) : null}
+      </div>
+    </>
   );
 }

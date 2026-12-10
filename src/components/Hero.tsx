@@ -18,8 +18,11 @@ export default function Hero() {
           sizes="100vw"
           className="scale-110 object-cover object-center blur-[1px]"
         />
-        <div className="absolute inset-0 bg-navy-950/75" />
-        <div className="absolute inset-0 bg-gradient-to-b from-navy-950/60 via-transparent to-navy-950/70" />
+        {/* Navy gradient overlay, PUC-style: darker behind the centred
+            headline and towards the bottom edge, lighter at the edges
+            so the real classroom photo stays clearly visible. */}
+        <div className="absolute inset-0 bg-gradient-to-b from-navy-950/40 via-navy-950/55 to-navy-950/85" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(5,13,51,0.55),transparent_72%)]" />
       </div>
 
       <div className="relative mx-auto max-w-6xl px-4 pb-32 pt-14 text-center sm:px-6 sm:pb-40 sm:pt-20">

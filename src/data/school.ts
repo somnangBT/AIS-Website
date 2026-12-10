@@ -20,6 +20,7 @@ export const SCHOOL = {
   managerPhoneHref: "tel:+855765521832",
   email: "phatphern1996@gmail.com",
   telegram: "https://t.me/ruralschool",
+  facebook: "https://www.facebook.com/profile.php?id=61552359674989",
 };
 
 export const ENGLISH_GROUPS: {
