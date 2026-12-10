@@ -14,7 +14,7 @@ const NAV_LINKS = [
   { href: "#contact", label: "ទំនាក់ទំនង" },
 ];
 
-// Small utility links on the left of the white masthead. PUC puts
+// Small utility links on the left of the sky-blue masthead. PUC puts
 // STUDENT · STAFF · ALUMNI there; on this one-page school site they
 // point at the sections parents and students ask about most.
 const UTILITY_LINKS = [
@@ -31,19 +31,22 @@ export default function Header() {
 
   return (
     <>
-      {/* White masthead, modelled on puc.edu.kh: utility links on the
+      {/* Sky-blue masthead, modelled on puc.edu.kh: utility links on the
           left, the school's logo + name in the centre, contact/social
-          buttons on the right. It scrolls away — the navy menu bar
-          below is the sticky part. (No search box: this is a one-page
-          site, and a search that finds nothing helps nobody.) */}
-      <div className="bg-white">
+          buttons on the right. The blue is the sky blue sampled from the
+          school logo itself (#0AB1FF); text on it is deep navy, which
+          reads far better on this bright blue than white would. It
+          scrolls away — the navy menu bar below is the sticky part.
+          (No search box: this is a one-page site, and a search that
+          finds nothing helps nobody.) */}
+      <div className="bg-[#0AB1FF]">
         <div className="mx-auto max-w-6xl px-4 py-4 sm:px-6 lg:grid lg:grid-cols-[1fr_auto_1fr] lg:items-center lg:gap-4">
           <nav className="hidden items-center gap-5 lg:flex" aria-label="តំណភ្ជាប់រហ័ស">
             {UTILITY_LINKS.map((link) => (
               <a
                 key={link.href + link.label}
                 href={link.href}
-                className="text-sm font-semibold text-navy-900 transition hover:text-gold-600"
+                className="text-sm font-semibold text-navy-950 transition hover:underline hover:underline-offset-4"
               >
                 {link.label}
               </a>
@@ -63,7 +66,7 @@ export default function Header() {
               <span className="block text-[22px] font-bold leading-snug text-navy-950 sm:text-3xl">
                 {SCHOOL.nameKm}
               </span>
-              <span className="mt-1 block text-[11px] font-semibold uppercase tracking-[0.22em] text-navy-800 sm:text-xs">
+              <span className="mt-1 block text-[11px] font-semibold uppercase tracking-[0.22em] text-navy-900 sm:text-xs">
                 {SCHOOL.nameEn}
               </span>
             </span>
