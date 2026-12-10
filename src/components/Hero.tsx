@@ -4,27 +4,50 @@ import { PhoneIcon } from "./icons";
 
 export default function Hero() {
   return (
-    <section id="top" className="bg-gradient-to-b from-navy-900 via-navy-800 to-navy-700">
-      <div className="mx-auto max-w-6xl px-4 py-14 text-center sm:px-6 sm:py-20">
-        <div className="mx-auto w-fit rounded-full bg-white p-1.5 ring-4 ring-gold-500/70">
+    <section id="top" className="relative scroll-mt-20 overflow-hidden bg-navy-950">
+      {/* Full-width photo hero (PUC-style): the school's real classroom
+          photo as background. The photo is small (700px), so it is
+          slightly scaled and softened under a deep-navy overlay — the
+          headline stack stays crisp. No video, by the school's request. */}
+      <div className="absolute inset-0" aria-hidden="true">
+        <Image
+          src="/photos/classroom-wide.jpg"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="scale-110 object-cover object-center blur-[1px]"
+        />
+        <div className="absolute inset-0 bg-navy-950/75" />
+        <div className="absolute inset-0 bg-gradient-to-b from-navy-950/60 via-transparent to-navy-950/70" />
+      </div>
+
+      <div className="relative mx-auto max-w-6xl px-4 pb-32 pt-14 text-center sm:px-6 sm:pb-40 sm:pt-20">
+        <div className="mx-auto w-fit rounded-full bg-white p-1 ring-4 ring-gold-500/70">
           <Image
             src="/logo.png"
             alt="និមិត្តសញ្ញា AIS"
-            width={128}
-            height={128}
-            className="h-24 w-24 rounded-full sm:h-32 sm:w-32"
+            width={80}
+            height={80}
+            className="h-16 w-16 rounded-full sm:h-20 sm:w-20"
             priority
           />
         </div>
 
-        <h1 className="mt-6 text-3xl font-bold leading-snug text-white sm:text-5xl sm:leading-snug">
+        <p className="mt-7 text-sm font-semibold tracking-[0.25em] text-gold-500 sm:text-base">
+          សូមស្វាគមន៍មកកាន់
+        </p>
+
+        <h1 className="mt-3 text-4xl font-bold leading-snug text-white sm:text-6xl sm:leading-snug">
           {SCHOOL.nameKm}
         </h1>
-        <p className="mt-2 text-sm font-semibold uppercase tracking-[0.2em] text-gold-500 sm:text-base">
+        <p className="mt-3 text-xs font-semibold uppercase tracking-[0.3em] text-brand-100 sm:text-base">
           {SCHOOL.nameEn}
         </p>
 
-        <p className="mt-5 text-base font-medium text-brand-100 sm:text-lg">
+        <div className="mx-auto mt-6 h-0.5 w-24 rounded-full bg-gold-500" />
+
+        <p className="mt-6 text-lg font-medium text-white sm:text-2xl">
           {SCHOOL.motto.map((m) => m.km).join(" · ")}
         </p>
 
@@ -33,7 +56,7 @@ export default function Hero() {
           សម្រាប់កុមារ ក្មេងជំទង់ និងយុវជន នៅរាជធានីភ្នំពេញ។
         </p>
 
-        <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+        <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
           <a
             href="#programs"
             className="flex h-13 w-full items-center justify-center rounded-full bg-gold-500 px-7 text-base font-bold text-navy-950 transition hover:bg-gold-600 sm:w-auto sm:text-lg"
@@ -48,19 +71,6 @@ export default function Hero() {
             ទាក់ទងសាលា
           </a>
         </div>
-
-        <figure className="mx-auto mt-10 max-w-3xl">
-          <Image
-            src="/photos/classroom-wide.jpg"
-            alt="បន្ទប់រៀនកុំព្យូទ័ររបស់សាលា សិស្សកំពុងរៀន"
-            width={700}
-            height={394}
-            className="aspect-video w-full rounded-3xl object-cover shadow-lg ring-4 ring-gold-500/60"
-          />
-          <figcaption className="mt-3 text-sm text-brand-100">
-            បន្ទប់រៀនកុំព្យូទ័ររបស់សាលា — ថ្នាក់ចុងសប្ដាហ៍ (សៅរ៍–អាទិត្យ)
-          </figcaption>
-        </figure>
       </div>
     </section>
   );

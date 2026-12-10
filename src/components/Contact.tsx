@@ -4,7 +4,7 @@ import { MailIcon, PhoneIcon, PinIcon, TelegramIcon } from "./icons";
 
 export default function Contact() {
   return (
-    <section id="contact" className="scroll-mt-20 bg-white">
+    <section id="contact" className="scroll-mt-20 bg-slate-50">
       <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-16">
         <SectionHeading
           title="ទំនាក់ទំនង និងការចុះឈ្មោះ"

@@ -1,9 +1,10 @@
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
+import FeatureCards from "@/components/FeatureCards";
 import About from "@/components/About";
 import Programs from "@/components/Programs";
-import Gallery from "@/components/Gallery";
 import Schedule from "@/components/Schedule";
+import Gallery from "@/components/Gallery";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 
@@ -13,10 +14,11 @@ export default function Home() {
       <Header />
       <main className="flex-1">
         <Hero />
+        <FeatureCards />
         <About />
         <Programs />
-        <Gallery />
         <Schedule />
+        <Gallery />
         <Contact />
       </main>
       <Footer />
