@@ -85,41 +85,115 @@ export const COMPUTER_SHIFTS: { name: string; time: string }[] = [
 ];
 
 // Real photos from the school's own Facebook posts (saved in
-// public/photos). Web-size versions — keep display sizes moderate.
-export const GALLERY_PHOTOS: { src: string; alt: string; caption: string }[] = [
+// public/photos), grouped into albums for the Gallery section.
+// Web-size versions — keep display sizes moderate.
+export const GALLERY_ALBUMS: {
+  title: string;
+  photos: { src: string; alt: string; caption: string }[];
+}[] = [
   {
-    src: "/photos/ceremony-speech.jpg",
-    alt: "កម្មវិធីចែកវិញ្ញាបនបត្ររបស់សាលា",
-    caption: "កម្មវិធីចែកវិញ្ញាបនបត្រ លើកទី ៦ · ២០២៦",
+    title: "ពិធីចែកវិញ្ញាបនបត្រ",
+    photos: [
+      {
+        src: "/photos/ceremony-speech.jpg",
+        alt: "កម្មវិធីចែកវិញ្ញាបនបត្ររបស់សាលា",
+        caption: "កម្មវិធីចែកវិញ្ញាបនបត្រ លើកទី ៦ · ២០២៦",
+      },
+      {
+        src: "/photos/ceremony-monk-mic.jpg",
+        alt: "ព្រះសង្ឃកំពុងមានព្រះបន្ទូលក្នុងកម្មវិធី",
+        caption: "កម្មវិធីចែកវិញ្ញាបនបត្រ លើកទី ៦ · ២០២៦",
+      },
+      {
+        src: "/photos/ceremony-certificate-1.jpg",
+        alt: "សិស្សទទួលវិញ្ញាបនបត្រ",
+        caption: "កម្មវិធីចែកវិញ្ញាបនបត្រ លើកទី ៦ · ២០២៦",
+      },
+      {
+        src: "/photos/ceremony-certificate-2.jpg",
+        alt: "សិស្សកាន់វិញ្ញាបនបត្រ",
+        caption: "កម្មវិធីចែកវិញ្ញាបនបត្រ លើកទី ៦ · ២០២៦",
+      },
+      {
+        src: "/photos/ceremony-certificate-3.jpg",
+        alt: "សិស្សទទួលវិញ្ញាបនបត្រពីព្រះសង្ឃ",
+        caption: "កម្មវិធីចែកវិញ្ញាបនបត្រ លើកទី ៦ · ២០២៦",
+      },
+      {
+        src: "/photos/ceremony-certificate-4.jpg",
+        alt: "សិស្សកាន់វិញ្ញាបនបត្រជាមួយព្រះសង្ឃ",
+        caption: "សិស្សទទួលវិញ្ញាបនបត្រ · លើកទី ៦",
+      },
+      {
+        src: "/photos/ceremony-monks-table.jpg",
+        alt: "ព្រះសង្ឃអង្គុយនៅតុក្នុងពិធីចែកវិញ្ញាបនបត្រ",
+        caption: "ព្រះសង្ឃក្នុងពិធីចែកវិញ្ញាបនបត្រ",
+      },
+      {
+        src: "/photos/ceremony-officials-papers.jpg",
+        alt: "មន្ត្រីអានឯកសារនៅតុក្នុងពិធី",
+        caption: "មន្ត្រីកំពុងអានឯកសារក្នុងពិធីចែកវិញ្ញាបនបត្រ",
+      },
+      {
+        src: "/photos/ceremony-guests-table.jpg",
+        alt: "មន្ត្រី និងភ្ញៀមកិត្តិយសអង្គុយនៅតុវែង សិស្សនៅពីក្រោយ",
+        caption: "មន្ត្រី និងភ្ញៀមកិត្តិយសក្នុងពិធីចែកវិញ្ញាបនបត្រ",
+      },
+    ],
   },
   {
-    src: "/photos/ceremony-certificate-1.jpg",
-    alt: "សិស្សទទួលវិញ្ញាបនបត្រ",
-    caption: "កម្មវិធីចែកវិញ្ញាបនបត្រ លើកទី ៦ · ២០២៦",
+    title: "ថ្នាក់កុំព្យូទ័រ",
+    photos: [
+      {
+        src: "/photos/classroom-students.jpg",
+        alt: "សិស្សកំពុងរៀននៅកុំព្យូទ័រ",
+        caption: "សិស្សអនុវត្តលើកុំព្យូទ័រ",
+      },
+      {
+        src: "/photos/classroom-desk.jpg",
+        alt: "សិស្សរៀនកុំព្យូទ័រតាមតុវែង",
+        caption: "សិស្សរៀនកុំព្យូទ័រតាមតុវែង",
+      },
+      {
+        src: "/photos/classroom-work.jpg",
+        alt: "សិស្សកំពុងរៀនកុំព្យូទ័រ",
+        caption: "ថ្នាក់កុំព្យូទ័រចុងសប្ដាហ៍",
+      },
+      {
+        src: "/photos/classroom-side.jpg",
+        alt: "ថ្នាក់កុំព្យូទ័រ មើលពីចំហៀងតាមតុ",
+        caption: "សិស្សរៀនកុំព្យូទ័រ (ទិដ្ឋភាពពីចំហៀង)",
+      },
+    ],
   },
   {
-    src: "/photos/ceremony-certificate-2.jpg",
-    alt: "សិស្សកាន់វិញ្ញាបនបត្រ",
-    caption: "កម្មវិធីចែកវិញ្ញាបនបត្រ លើកទី ៦ · ២០២៦",
-  },
-  {
-    src: "/photos/ceremony-certificate-3.jpg",
-    alt: "សិស្សទទួលវិញ្ញាបនបត្រពីព្រះសង្ឃ",
-    caption: "កម្មវិធីចែកវិញ្ញាបនបត្រ លើកទី ៦ · ២០២៦",
-  },
-  {
-    src: "/photos/ceremony-monk-mic.jpg",
-    alt: "ព្រះសង្ឃកំពុងមានព្រះបន្ទូលក្នុងកម្មវិធី",
-    caption: "កម្មវិធីចែកវិញ្ញាបនបត្រ លើកទី ៦ · ២០២៦",
-  },
-  {
-    src: "/photos/director-graduation-group.jpg",
-    alt: "រូបក្រុមក្នុងពិធីប្រគល់សញ្ញាបត្រ",
-    caption: "ពិធីប្រគល់សញ្ញាបត្រ នៅសាកលវិទ្យាល័យបញ្ញាសាស្ត្រ · ២០២៦",
-  },
-  {
-    src: "/photos/classroom-work.jpg",
-    alt: "សិស្សកំពុងរៀនកុំព្យូទ័រ",
-    caption: "ថ្នាក់កុំព្យូទ័រចុងសប្ដាហ៍",
+    title: "ពិធីប្រគល់សញ្ញាបត្រ នៅសាកលវិទ្យាល័យបញ្ញាសាស្ត្រ",
+    photos: [
+      {
+        src: "/photos/director-diploma.jpg",
+        alt: "នាយកសាលាកំពុងទទួលសញ្ញាបត្របរិញ្ញាបត្រ",
+        caption: "នាយកសាលាទទួលសញ្ញាបត្របរិញ្ញាបត្រ · ២០២៦",
+      },
+      {
+        src: "/photos/director-graduation-group.jpg",
+        alt: "ថ្នាក់ដឹកនាំកំពុងថ្លែងសុន្ទរកថានៅលើវេទិកា",
+        caption: "ថ្នាក់ដឹកនាំថ្លែងសុន្ទរកថាក្នុងពិធីប្រគល់សញ្ញាបត្រ",
+      },
+      {
+        src: "/photos/director-stage-group.jpg",
+        alt: "រូបក្រុមនៅលើឆាកពិធីប្រគល់សញ្ញាបត្រ",
+        caption: "រូបក្រុមនៅលើឆាកពិធីប្រគល់សញ្ញាបត្រ PUC",
+      },
+      {
+        src: "/photos/director-podium-speaker.jpg",
+        alt: "វាគ្មិនកំពុងថ្លែងសុន្ទរកថានៅវេទិកា",
+        caption: "វាគ្មិនថ្លែងក្នុងពិធីប្រគល់សញ្ញាបត្រ នៅ PUC",
+      },
+      {
+        src: "/photos/director-audience.jpg",
+        alt: "ទស្សនិកជនក្នុងពិធីប្រគល់សញ្ញាបត្រ",
+        caption: "ទស្សនិកជនក្នុងពិធីប្រគល់សញ្ញាបត្រ",
+      },
+    ],
   },
 ];
