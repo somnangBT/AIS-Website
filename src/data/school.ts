@@ -21,10 +21,10 @@ export const SCHOOL = {
   email: "phatphern1996@gmail.com",
   telegram: "https://t.me/ruralschool",
   facebook: "https://www.facebook.com/profile.php?id=61552359674989",
-  // Map pin: Wat Koh Andaet — the school is immediately north of the wat.
+  // Map pin: exact school location given by the user 2026-12-13.
   mapEmbedUrl:
-    "https://www.google.com/maps?q=10.993285,105.283691&z=15&output=embed",
-  mapUrl: "https://www.google.com/maps/search/?api=1&query=10.993285,105.283691",
+    "https://www.google.com/maps?q=10.994669,105.284955&z=15&output=embed",
+  mapUrl: "https://www.google.com/maps/search/?api=1&query=10.994669,105.284955",
 };
 
 export const ENGLISH_GROUPS: {
