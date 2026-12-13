@@ -81,3 +81,21 @@ body {
     transform: none;
   }
 }
+
+/* Announcement ticker under the menu bar (Header.tsx). The track holds
+   the message twice and slides -50% for a seamless loop. */
+@keyframes ticker-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.ticker-track {
+  animation: ticker-scroll 32s linear infinite;
+}
+.ticker:hover .ticker-track {
+  animation-play-state: paused;
+}
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track {
+    animation: none;
+  }
+}

@@ -169,6 +169,24 @@ export default function Header() {
           </nav>
         ) : null}
       </div>
+
+      {/* Announcement ticker under the menu bar. */}
+      <div className="ticker overflow-hidden bg-gold-500 py-2" aria-label="សេចក្ដីជូនដំណឹង">
+        <div className="ticker-track flex w-max whitespace-nowrap">
+          {[0, 1].map((copy) => (
+            <p
+              key={copy}
+              aria-hidden={copy === 1}
+              className="pr-2 text-[15px] font-semibold text-navy-950"
+            >
+              📣 បើកទទួលពាក្យ ២៤ ម៉ោង ដែលបង្រៀនកម្មវិធី ២ គឺ
+              ភាសាអង់គ្លេសទូទៅ ចាប់ពីកម្រិតកុមាររហូតដល់កម្រិតវិទ្យាល័យ និង
+              កុំព្យូទ័ររដ្ឋបាល សម្រាប់ប្រើប្រាស់ក្នុងការងារការិយាល័យ
+              <span className="mx-6">✦</span>
+            </p>
+          ))}
+        </div>
+      </div>
     </>
   );
 }
