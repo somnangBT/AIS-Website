@@ -1,29 +1,38 @@
-# AIS Website — គេហទំព័រព័ត៌មានសាលា AIS
+# AIS Website — Atijataputta International School
 
-Public information website for **សាលាអន្តរជាតិ អតិជាតបុត្ត (AIS — Atijataputta
-International School)**, Phnom Penh.
+Public information website for **សាលាអន្តរជាតិ អតិជាតបុត្ត (AIS)**,
+Prey Veng, Cambodia. Khmer-first, mobile-first, no login, no student data.
 
-This is a brochure site only: school information, study programs, class
-times, and contact buttons (phone / Telegram / email). It has **no login
-and no student data** — the internal School Management System lives in a
-separate project (`C:\dev\School Management System`). Registration is in
-person at the school office.
+🌐 Live: https://atijataputta.vercel.app
 
-## Run
-
-```bash
-npm install
-npm run dev    # development
-npm run build  # production build
-npm run start  # production server
-```
+![AIS school](public/photos/classroom-wide.jpg)
 
 ## Content
 
-All school facts (programs, books, times, contacts) live in
-`src/data/school.ts`. Edit that one file to update the site. Do not add
-fees or figures the school has not published — visitors are directed to
-contact the school instead.
+- English program: 9 levels (K.I – HS L3), Mon–Fri 17:30–19:00
+- Computer courses: MS Word / Excel / PowerPoint, Google basics, Basic AI (Sat–Sun)
+- Photo gallery, class schedules, location map, contact buttons
+  (Facebook / phone / Telegram)
 
-Stack: Next.js 16.5 · React 19 · TypeScript · Tailwind CSS 4 · Kantumruy
-Pro font (Khmer-first, mobile-first).
+## Stack
+
+Next.js · React · TypeScript · Tailwind CSS · Vercel
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+## Checks
+
+```bash
+npm run lint
+npm test
+npm run build
+```
+
+CI runs lint, smoke tests and build on every push (GitHub Actions).
+
+Developed by [YORN Somnang](https://yorn-somnang.vercel.app)
